@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ziplens"
+version = "1.0.0"
+description = "Zero-dependency ZIP archive inspector CLI: hand-rolled parser, CRC-32 verification, traversal-safe extraction"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Muhammad Abrar" }]
+
+[project.scripts]
+ziplens = "ziplens.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
