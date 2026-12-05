@@ -99,7 +99,7 @@ pip install pytest
 python -m pytest
 ```
 
-The suite (50+ tests) builds fixtures with the stdlib `zipfile` module
+The suite (45 tests) builds fixtures with the stdlib `zipfile` module
 and with a hand-rolled builder for malformed archives, CRC corruption,
 data descriptors, ZIP64 records, and traversal attacks. The library under
 test never imports `zipfile`.
